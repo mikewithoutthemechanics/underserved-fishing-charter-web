@@ -1,0 +1,80 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--deep-blue);
+}
+
+.login-container {
+  background: var(--ocean-blue);
+  padding: 4rem;
+  border: 3px solid var(--teal-accent);
+  max-width: 400px;
+  width: 100%;
+}
+
+.logo-link {
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: 0.2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  cursor: pointer;
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--foam);
+}
+
+.login-form input {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: transparent;
+  border: 2px solid var(--teal-accent);
+  color: var(--foam);
+  font-size: 1rem;
+  outline: none;
+}
+
+.login-form input::placeholder {
+  color: var(--foam);
+  opacity: 0.5;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 1rem;
+  background: var(--coral);
+  color: var(--deep-blue);
+  border: none;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.login-form button:hover {
+  transform: translateY(-2px);
+}
+
+.forgot-password {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.forgot-password a {
+  color: var(--teal-accent);
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  color: var(--coral);
+}

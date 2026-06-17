@@ -1,0 +1,186 @@
+.dashboard {
+  min-height: 100vh;
+  background: var(--deep-blue);
+}
+
+.dashboard-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(23, 42, 69, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+  padding: 1rem 5%;
+  border-bottom: 2px solid var(--teal-accent);
+}
+
+.dashboard-header .logo {
+  font-size: 1.5rem;
+  color: var(--teal-accent);
+}
+
+.dashboard-header nav a {
+  color: var(--foam);
+  text-decoration: none;
+}
+
+.dashboard-content {
+  display: flex;
+  padding-top: 80px;
+  min-height: calc(100vh - 80px);
+}
+
+.sidebar {
+  width: 200px;
+  background: var(--ocean-blue);
+  padding: 2rem 1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 1rem;
+}
+
+.sidebar a {
+  color: var(--foam);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  display: block;
+  transition: background 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: var(--teal-accent);
+  color: var(--deep-blue);
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem 5%;
+}
+
+.main-content h2 {
+  margin-bottom: 2rem;
+  color: var(--gold);
+}
+
+.bookings-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.booking-card {
+  display: grid;
+  grid-template-columns: 120px 1fr auto auto;
+  align-items: center;
+  background: rgba(23, 42, 69, 0.5);
+  padding: 1.5rem;
+  border: 1px solid var(--teal-accent);
+}
+
+.booking-date {
+  font-weight: bold;
+  color: var(--teal-accent);
+}
+
+.booking-details {
+  display: flex;
+  gap: 2rem;
+}
+
+.booking-status {
+  padding: 0.25rem 1rem;
+  background: var(--coral);
+  color: var(--deep-blue);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.dashboard-header nav .logout-btn {
+  background: none;
+  border: none;
+  color: var(--foam);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.new-booking-btn {
+  padding: 0.75rem 1.5rem;
+  background: var(--teal-accent);
+  color: var(--deep-blue);
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.no-bookings {
+  color: var(--foam);
+  opacity: 0.7;
+  padding: 2rem;
+  text-align: center;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: var(--ocean-blue);
+  padding: 2rem;
+  border: 2px solid var(--teal-accent);
+  max-width: 400px;
+  width: 100%;
+}
+
+.modal h3 {
+  margin-bottom: 1.5rem;
+  color: var(--gold);
+}
+
+.modal input,
+.modal select {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  background: transparent;
+  border: 1px solid var(--teal-accent);
+  color: var(--foam);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.modal-actions button {
+  flex: 1;
+  padding: 0.75rem;
+  background: var(--teal-accent);
+  color: var(--deep-blue);
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.error-message {
+  color: var(--coral);
+  margin-top: 1rem;
+  text-align: center;
+}
